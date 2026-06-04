@@ -1,0 +1,105 @@
+{
+  "course": "ENVS 320 · Spring 2026",
+  "instructorCode": "gold sage reed pine",
+  "rubric": [
+    {
+      "id": "content",
+      "name": "Content & Substance",
+      "max": 10,
+      "desc": "Depth, accuracy, and relevance of the material; quality of evidence and analysis."
+    },
+    {
+      "id": "delivery",
+      "name": "Delivery & Presence",
+      "max": 10,
+      "desc": "Vocal clarity, pacing, eye contact, and overall confidence."
+    },
+    {
+      "id": "visuals",
+      "name": "Visual Aids & Slides",
+      "max": 10,
+      "desc": "Slides and visuals are legible, well-designed, and reinforce the message."
+    },
+    {
+      "id": "engagement",
+      "name": "Engagement & Q&A",
+      "max": 5,
+      "desc": "Connects with the audience and handles questions thoughtfully."
+    },
+    {
+      "id": "time",
+      "name": "Time Management",
+      "max": 5,
+      "desc": "Stays within the allotted time and paces the content appropriately."
+    }
+  ],
+  "records": {
+    "g1": {
+      "date": "June 4, 2026",
+      "overall": "\n* Engagement\n- Post-catch-up questions for the audiences\n- Create a content slide for audience easy to follow\n* Body language (Stand straight)\n- Make a word list for the audience to understand the vocabulary\n* Language\n- Pronunciation (Commercially)\n-Simplify the language to make the audience understand ( high-frequency word usage)\n",
+      "delivery": 7,
+      "content": 8,
+      "engagement": 3,
+      "visuals": 8,
+      "time": 4
+    }
+  },
+  "groups": [
+    {
+      "id": "g1",
+      "number": 1,
+      "topic": "Breaking barriers: Diversity and First in Hollywood",
+      "members": [
+        {
+          "id": "m1",
+          "name": "Mom channa",
+          "key": "reed pine dune wren"
+        },
+        {
+          "id": "m2",
+          "name": "Oeun Chumneanh",
+          "key": "sage moss clay tide"
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "number": 2,
+      "topic": "Urban Heat Islands & Tree Canopy",
+      "members": [
+        {
+          "id": "m3",
+          "name": "Priya Nair",
+          "key": "lark fern gale glen"
+        },
+        {
+          "id": "m4",
+          "name": "Liam Chen",
+          "key": "cove mist leaf kelp"
+        },
+        {
+          "id": "m5",
+          "name": "Aisha Rahman",
+          "key": "rock sand snow rain"
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "number": 3,
+      "topic": "Tidal Energy Feasibility",
+      "members": [
+        {
+          "id": "m6",
+          "name": "Sofia Alvarez",
+          "key": "jade opal teal lime"
+        },
+        {
+          "id": "m7",
+          "name": "Noah Bergström",
+          "key": "plum rose palm reef"
+        }
+      ]
+    }
+  ]
+}

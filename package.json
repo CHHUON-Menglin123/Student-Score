@@ -1,0 +1,16 @@
+{
+  "name": "presentation-scorer-server",
+  "version": "1.0.0",
+  "description": "Backend + web app for scoring university group presentations. Stores data on disk; students sign in with a 4-word key and only see their own group.",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
